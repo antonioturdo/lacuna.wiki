@@ -1,5 +1,6 @@
 La definizione di un componente è costituita da:
 
+* Alias
 * Nome
 * Descrizione
 * Parametri (per ciascuno di questi: nome, tipo, obbligatorietà)
